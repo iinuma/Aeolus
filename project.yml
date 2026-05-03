@@ -1,0 +1,21 @@
+name: Aeolus
+options:
+  bundleIdPrefix: com.iinuma
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Aeolus:
+    type: application
+    platform: iOS
+    sources:
+      - Aeolus
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.iinuma.aeolus
+        SWIFT_VERSION: 5.9
+    info:
+      path: Aeolus/Info.plist
+      properties:
+        CFBundleDisplayName: Aeolus
+        NSLocationWhenInUseUsageDescription: "現在地の風データを取得してルートを提案します"
+        UILaunchScreen: {}

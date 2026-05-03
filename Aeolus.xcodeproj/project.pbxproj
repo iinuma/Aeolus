@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2D0DCDECB3A24965872F9B26 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC41B57555C8B04ADB1FDD43 /* ContentView.swift */; };
+		40AC21F53E589AE85187B575 /* CompassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D635BAE5E58BBE4D4EEEAD05 /* CompassView.swift */; };
+		5B4C758E3444F9DBD08937BB /* AeolusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C812A61F6A4E14B2AB2C1932 /* AeolusApp.swift */; };
+		878DCA33830E09DF5D1C8422 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DD2212D3DE8C3888337598 /* Models.swift */; };
+		9772A109B6D3D4F5E89E8CA3 /* ScoreCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E77E1CF5AB9F6602BD8063B5 /* ScoreCalculator.swift */; };
+		B989B0A3BAD3214BEF3A4F14 /* AeolusViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E64AC2A7AEE6D580E452E06 /* AeolusViewModel.swift */; };
+		C04695E9FDF95E0A90916214 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0789BEF0A4201C4DFCB9356B /* LocationManager.swift */; };
+		D528C124DB63B0B790AB7722 /* WindService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2822472CAFD606216A40A301 /* WindService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0789BEF0A4201C4DFCB9356B /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		2822472CAFD606216A40A301 /* WindService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindService.swift; sourceTree = "<group>"; };
+		47CDBB4D7704F30EE08D8A43 /* Aeolus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aeolus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E64AC2A7AEE6D580E452E06 /* AeolusViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AeolusViewModel.swift; sourceTree = "<group>"; };
+		BC41B57555C8B04ADB1FDD43 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C812A61F6A4E14B2AB2C1932 /* AeolusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AeolusApp.swift; sourceTree = "<group>"; };
+		C86645998989D59D5427741C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D635BAE5E58BBE4D4EEEAD05 /* CompassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompassView.swift; sourceTree = "<group>"; };
+		E77E1CF5AB9F6602BD8063B5 /* ScoreCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreCalculator.swift; sourceTree = "<group>"; };
+		E9DD2212D3DE8C3888337598 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		39F2635100F6ACC0EBA4F637 /* Aeolus */ = {
+			isa = PBXGroup;
+			children = (
+				C812A61F6A4E14B2AB2C1932 /* AeolusApp.swift */,
+				5E64AC2A7AEE6D580E452E06 /* AeolusViewModel.swift */,
+				D635BAE5E58BBE4D4EEEAD05 /* CompassView.swift */,
+				BC41B57555C8B04ADB1FDD43 /* ContentView.swift */,
+				C86645998989D59D5427741C /* Info.plist */,
+				0789BEF0A4201C4DFCB9356B /* LocationManager.swift */,
+				E9DD2212D3DE8C3888337598 /* Models.swift */,
+				E77E1CF5AB9F6602BD8063B5 /* ScoreCalculator.swift */,
+				2822472CAFD606216A40A301 /* WindService.swift */,
+			);
+			path = Aeolus;
+			sourceTree = "<group>";
+		};
+		63BEA4F94B070FFC897994C1 = {
+			isa = PBXGroup;
+			children = (
+				39F2635100F6ACC0EBA4F637 /* Aeolus */,
+				819FAEDF32A11B95A183573C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		819FAEDF32A11B95A183573C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47CDBB4D7704F30EE08D8A43 /* Aeolus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10F0B156BE034556A00F546B /* Aeolus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0C00549FE9D4CA23E4B89D8B /* Build configuration list for PBXNativeTarget "Aeolus" */;
+			buildPhases = (
+				FC3B1C2083BAD230D1A93370 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Aeolus;
+			packageProductDependencies = (
+			);
+			productName = Aeolus;
+			productReference = 47CDBB4D7704F30EE08D8A43 /* Aeolus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5841313427E3248FA90AD8F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = ECD335BCF9EE630B2AA6A676 /* Build configuration list for PBXProject "Aeolus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 63BEA4F94B070FFC897994C1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 819FAEDF32A11B95A183573C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10F0B156BE034556A00F546B /* Aeolus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC3B1C2083BAD230D1A93370 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B4C758E3444F9DBD08937BB /* AeolusApp.swift in Sources */,
+				B989B0A3BAD3214BEF3A4F14 /* AeolusViewModel.swift in Sources */,
+				40AC21F53E589AE85187B575 /* CompassView.swift in Sources */,
+				2D0DCDECB3A24965872F9B26 /* ContentView.swift in Sources */,
+				C04695E9FDF95E0A90916214 /* LocationManager.swift in Sources */,
+				878DCA33830E09DF5D1C8422 /* Models.swift in Sources */,
+				9772A109B6D3D4F5E89E8CA3 /* ScoreCalculator.swift in Sources */,
+				D528C124DB63B0B790AB7722 /* WindService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2F8CB4570E0D0496613CCE6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = V53N86QT52;
+				INFOPLIST_FILE = Aeolus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.iinuma.aeolus;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4632CBB2D7B6DFC6188CA20F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6B4AAC195F07A359360F95C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = V53N86QT52;
+				INFOPLIST_FILE = Aeolus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.iinuma.aeolus;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C2B56E2F04FE9D48EE844AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C00549FE9D4CA23E4B89D8B /* Build configuration list for PBXNativeTarget "Aeolus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B4AAC195F07A359360F95C7 /* Debug */,
+				2F8CB4570E0D0496613CCE6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ECD335BCF9EE630B2AA6A676 /* Build configuration list for PBXProject "Aeolus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C2B56E2F04FE9D48EE844AB /* Debug */,
+				4632CBB2D7B6DFC6188CA20F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5841313427E3248FA90AD8F3 /* Project object */;
+}
